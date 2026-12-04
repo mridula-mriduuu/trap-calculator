@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10111b" />
+  <title>Trap Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Trap Calculator home"><span class="brand-mark">✳</span> TRAP<span>CALC</span></a>
+      <div class="status"><span class="status-dot"></span> ALL SYSTEMS NORMAL</div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">THE CALCULATOR THAT HAS A SECRET</p>
+      <h1>Numbers first.<br><span>Freedom later.</span></h1>
+      <p class="sub">A clean, simple calculator. Nothing suspicious here. 👀</p>
+    </section>
+
+    <section class="calculator" aria-label="Calculator">
+      <div class="calc-top"><span>STANDARD</span><span class="dots">•••</span></div>
+      <div class="display">
+        <div class="expression" id="expression" aria-live="polite">Ready when you are</div>
+        <div class="result" id="result" aria-live="polite">0</div>
+      </div>
+      <div class="keypad" id="keypad">
+        <button class="key utility" data-key="AC">AC</button>
+        <button class="key utility" data-key="DEL" aria-label="Delete">⌫</button>
+        <button class="key utility" data-key="%">%</button>
+        <button class="key operator" data-key="/">÷</button>
+
+        <button class="key" data-key="7">7</button><button class="key" data-key="8">8</button><button class="key" data-key="9">9</button><button class="key operator" data-key="*">×</button>
+        <button class="key" data-key="4">4</button><button class="key" data-key="5">5</button><button class="key" data-key="6">6</button><button class="key operator" data-key="-">−</button>
+        <button class="key" data-key="1">1</button><button class="key" data-key="2">2</button><button class="key" data-key="3">3</button><button class="key operator" data-key="+">+</button>
+        <button class="key utility" data-key="±">±</button><button class="key" data-key="0">0</button><button class="key" data-key=".">.</button><button class="key equals" data-key="=">=</button>
+      </div>
+      <div class="calc-footer"><span>✦</span> A little math. A little mischief.</div>
+    </section>
+
+    <footer class="page-footer">MADE FOR FRIENDS • NO ACTUAL SUBSCRIPTIONS • JUST FOR FUN</footer>
+  </main>
+
+  <div class="modal-backdrop" id="prankModal" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Close dialog">×</button>
+      <div class="modal-icon">🔒</div>
+      <p class="modal-kicker">PREMIUM FEATURE DETECTED</p>
+      <h2 id="modalTitle">Whoa there.<br><span>Going back costs extra.</span></h2>
+      <p class="modal-copy">Your freedom is currently on the Premium plan. Unlock the exit for just:</p>
+      <div class="price">৳999 <small>/ month</small></div>
+      <p class="tiny-note">Relax. This is a prank. No payment details are collected and nobody gets charged. 😂</p>
+      <button class="subscribe" id="subscribeBtn">UNLOCK MY FREEDOM <span>↗</span></button>
+      <button class="stay" id="stayBtn">I'll stay and calculate</button>
+      <button class="secret" id="secretExit">psst... secret exit</button>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
